@@ -1,6 +1,6 @@
 #Basic Data Type
 name = "Mahlatse" #string
-age = 28 #integer
+birth_year = 1997 #integer
 height = 2.5 #float
 is_male = True #boolean
 
@@ -40,4 +40,29 @@ nums.sort()
 print(nums)  # [0, 1, 2, 4, 5]
 nums.clear()
 print(nums)  # []
+
+#Modifying the dictionary
+person["age"] = 30
+print(person)  # {'name': 'Alice', 'age': 30}
+person["name"] = "Bob"
+print(person)  # {'name': 'Bob', 'age': 30}
+person.update({"country": "USA", "age": 35})
+print(person)  # {'name': 'Bob', 'age': 35, 'country': 'USA'}
+age = person.pop("age")
+print(age)     # 35
+print(person)  # {'name': 'Bob', 'country': 'USA'}
+del person["country"]
+print(person)  # {'name': 'Bob'}
+
+print(person.keys())    # dict_keys(['name'])
+print(person.values())  # dict_values(['Bob'])
+print(person.items())   # dict_items([('name', 'Bob')])
+print(person.get("name"))   # 'Bob'
+print(person.get("height", "Not found"))  # 'Not found'
+
+person.clear()
+print(person)  # {}
+
+
+
 
