@@ -1,10 +1,11 @@
-while True:
-    name = input("Enter your name: ")
+name = input("What is your name? ")
+height = input(f"Thank you {name}, so how tall are you? ")
+unit = input("Is your height in centimeter (cm) or meter (m)? ")
 
-    if len(name) < 3:
-        print("The name must be at least 3 characters long.")
-    elif len(name) > 50:
-        print("The name cannot be more than 50 characters long.")
-    else:
-        print("You have been successfully added to the list of people going to the conference.")
-        break
+if unit.lower() == "m" or unit.lower() == "meter":
+    height = int(height) * 100
+    print(f"Your height in centimeter is {height}cm")
+elif unit.lower() == "cm" or unit.lower() == "centimeter":
+    height = int(height) / 100
+    print(f"Your height in meter is {height}m")
+
